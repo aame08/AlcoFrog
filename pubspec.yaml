@@ -1,0 +1,46 @@
+name: alco_frog
+description: "An application for tracking alcohol consumed."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  table_calendar: ^3.2.0
+  drift: ^2.33.0
+  sqlite3: ^3.3.1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  fl_chart: ^1.2.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  build_runner: ^2.15.0
+  drift_dev: ^2.33.0
+
+  flutter_launcher_icons: "^0.14.4"
+
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/alco_icons/
+    - assets/images/
+    - assets/icon/
